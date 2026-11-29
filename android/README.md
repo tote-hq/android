@@ -7,7 +7,7 @@ Webshell de Android que abre [https://sol.changuito.me](https://sol.changuito.me
 | Nombre en el launcher | Changuito |
 | Application id | `me.changuito.sol` |
 | URL | `https://sol.changuito.me/` |
-| `versionCode` / `versionName` | `4` / `1.0.3` |
+| `versionCode` / `versionName` | `5` / `1.0.4` |
 | minSdk / targetSdk / compileSdk | 28 / 37 / 37 |
 | CLI que generó el proyecto | `solana-mobile` 0.6.0, el 21 oct 2026 |
 | Alias del keystore de release | `changuito` |
